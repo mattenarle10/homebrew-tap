@@ -1,9 +1,9 @@
 cask "marka-md" do
   arch intel: "_intel"
 
-  version "1.7.12"
-  sha256 arm:   "e4a62105ee0f069c6cbb234ca5cfad00fb7ec2961642df003c5e34bfa46b5317",
-         intel: "1d4aa9eb57f3df4d80f9b17c66db4224ba6bd5a8a30d569f17f463b606324c90"
+  version "1.7.13"
+  sha256 arm:   "14d9936441aed74d6948547fcf815b712259abf729687c7f35682584669b8c2b",
+         intel: "9426c21fff1a2d377f78d7ee6e176ccc66655a2bedbb42f52b6929e939e2b54d"
 
   url "https://github.com/mattenarle10/markamd/releases/download/v#{version}/marka.md#{arch}.dmg",
       verified: "github.com/mattenarle10/markamd/"
