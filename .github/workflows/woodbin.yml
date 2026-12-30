@@ -1,0 +1,31 @@
+name: Test Woodbin installation
+on:
+  push:
+    branches: [main]
+    paths: [Formula/woodbin.rb, .github/workflows/woodbin.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: macos-15
+    timeout-minutes: 25
+    env:
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+      HOMEBREW_NO_INSTALL_CLEANUP: "1"
+    steps:
+      - name: Install from the public tap
+        run: |
+          brew install mattenarle10/tap/woodbin
+          test "$(git -C "$(brew --repository mattenarle10/tap)" rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Test both commands and agent skills
+        run: |
+          brew test mattenarle10/tap/woodbin
+          wb --version
+          woodbin --version
+          git init -q -b main example
+          cd example
+          git -c user.name=Fixture -c user.email=test@example.invalid commit --allow-empty -qm start
+          wb scan

@@ -1,8 +1,17 @@
 # homebrew-tap
 
-Homebrew tap for [marka.md](https://markamd.vercel.app/).
+## [Woodbin](https://github.com/mattenarle10/woodbin)
 
-## install
+```sh
+brew install mattenarle10/tap/woodbin
+wb
+```
+
+Run `wb skills install` to add the Codex and Claude Code skills.
+
+## [marka.md](https://markamd.vercel.app/)
+
+### Install
 
 ```sh
 brew tap mattenarle10/tap
@@ -15,7 +24,7 @@ Or install without tapping first:
 brew install --cask mattenarle10/tap/marka-md
 ```
 
-## update
+### Update
 
 marka.md has its own signed in-app updater. Homebrew users can also upgrade through brew after this tap is bumped for a new release:
 
