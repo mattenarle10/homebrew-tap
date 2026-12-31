@@ -1,8 +1,8 @@
 class Woodbin < Formula
   desc "Review Git worktrees and clean up local branches"
   homepage "https://github.com/mattenarle10/woodbin"
-  url "https://github.com/mattenarle10/woodbin/archive/refs/tags/v0.2.3.tar.gz"
-  sha256 "6f2c82d96535b15b13aad759693772dd8be85d893e3190586c05a023be402683"
+  url "https://github.com/mattenarle10/woodbin/archive/refs/tags/v0.2.4.tar.gz"
+  sha256 "c155381a3216dc861e57c5da956d73e0b838cd80196f0e5954cad8ee91face33"
   license "MIT"
   head "https://github.com/mattenarle10/woodbin.git", branch: "main"
 
